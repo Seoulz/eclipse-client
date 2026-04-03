@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "dev.eclipse.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "MixinMinecraftClient",
+    "MixinClientPlayerEntity",
+    "MixinClientPlayNetworkHandler",
+    "MixinGameRenderer",
+    "MixinKeyboardHandler",
+    "MixinPlayerEntity",
+    "MixinLivingEntity",
+    "MixinEntity",
+    "MixinClientConnection",
+    "accessor.IMinecraftAccessor",
+    "accessor.IMultiPlayerGameModeAccessor",
+    "accessor.ITimerAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
