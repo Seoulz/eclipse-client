@@ -5,6 +5,8 @@ import dev.eclipse.command.commands.ConfigCommand;
 import dev.eclipse.command.commands.FriendCommand;
 import dev.eclipse.command.commands.HelpCommand;
 import dev.eclipse.command.commands.HClipCommand;
+import dev.eclipse.command.commands.PanicCommand;
+import dev.eclipse.command.commands.PeekCommand;
 import dev.eclipse.command.commands.PrefixCommand;
 import dev.eclipse.command.commands.ToggleCommand;
 import dev.eclipse.command.commands.VClipCommand;
@@ -41,6 +43,8 @@ public final class CommandManager {
         commands.add(new VClipCommand());
         commands.add(new ConfigCommand());
         commands.add(new WaypointCommand());
+        commands.add(new PanicCommand());
+        commands.add(new PeekCommand());
     }
 
     public String getPrefix() {

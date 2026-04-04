@@ -40,6 +40,17 @@ public abstract class Module {
         ConfigManager.getInstance().saveModules();
     }
 
+    /** Disables without toast; used by panic / bulk disable. */
+    public void forceDisable() {
+        if (!enabled) {
+            return;
+        }
+        enabled = false;
+        EclipseClient.getInstance().getEventBus().unsubscribe(this);
+        onDisable();
+        ConfigManager.getInstance().saveModules();
+    }
+
     protected void onEnable() {}
 
     protected void onDisable() {}

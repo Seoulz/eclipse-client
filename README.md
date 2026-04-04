@@ -2,32 +2,35 @@
 
 A full-featured Minecraft utility mod for **Minecraft 26.1** on **Fabric**.
 
-**87 modules** | **12 HUD elements** | **9 commands** | Polished ClickGUI with animations
+**117 modules** | **16 HUD elements** | **11 commands** | Polished ClickGUI with animations
 
 ---
 
 ## Features
 
-### Combat (15 modules)
-KillAura, AutoCrystal, BedAura, AnchorAura, Surround, HoleFill, AutoTotem, Velocity, Criticals, Reach, AimAssist, AutoArmor, Offhand, AutoTrap, BowAimbot
+### Combat (23 modules)
+KillAura, AutoCrystal, BedAura, AnchorAura, Surround, HoleFill, AutoTotem, Velocity, Criticals, Reach, AimAssist, AutoArmor, Offhand, AutoTrap, BowAimbot, **TriggerBot**, **BowSpam**, **AutoCity**, **PopCounter**, **AutoWeb**, **AntiSurround**, **SelfWeb**, **AutoGap**
 
-### Movement (16 modules)
-Sprint, Speed, Flight, ElytraFly, Step, NoFall, NoSlow, LongJump, Jesus, SafeWalk, Strafe, AntiVoid, Phase, Scaffold, BoatFly, EntitySpeed
+### Movement (20 modules)
+Sprint, Speed, Flight, ElytraFly, Step, NoFall, NoSlow, LongJump, Jesus, SafeWalk, Strafe, AntiVoid, Phase, Scaffold, BoatFly, EntitySpeed, **AntiLevitation**, **Parkour**, **TickShift**, **ElytraTweaks**
 
-### Render (22 modules)
-ESP, StorageESP, HoleESP, Tracers, Nametags, Xray, Fullbright, Chams, FreeCam, CameraClip, NoRender, Trajectories, BlockHighlight, BreakESP, LogoutSpots, Zoom, CustomFOV, Animations, TimeChanger, HandView, ClickGUI, HUDEditor
+### Render (26 modules)
+ESP, StorageESP, HoleESP, Tracers, Nametags, Xray, Fullbright, Chams, FreeCam, CameraClip, NoRender, Trajectories, BlockHighlight, BreakESP, LogoutSpots, Zoom, CustomFOV, Animations, TimeChanger, HandView, **Hitmarkers**, **RangeCircle**, **FreeLook**, **BreadCrumbs**, ClickGUI, HUDEditor
 
-### Player (15 modules)
-AutoEat, AutoTool, AutoFish, FastPlace, FastBreak, AntiHunger, NoRotate, AutoRespawn, ChestStealer, InventorySorter, AutoWalk, Blink, FakeLag, PacketMine, Rotation
+### Player (22 modules)
+AutoEat, AutoTool, AutoFish, FastPlace, FastBreak, AntiHunger, NoRotate, AutoRespawn, ChestStealer, InventorySorter, AutoWalk, Blink, FakeLag, PacketMine, Rotation, **HotbarReplenish**, **MultiTask**, **InventoryMove**, **AutoEXP**, **XCarry**, **InventoryCleaner**, **GhostHand**
 
-### World (8 modules)
-Nuker, AutoSign, AutoBuild, Timer, StashFinder, NewChunks, Ambience, AutoMine
+### World (12 modules)
+Nuker, AutoSign, AutoBuild, Timer, StashFinder, NewChunks, Ambience, AutoMine, **AirPlace**, **ForcePlace**, **LiquidInteract**, **AutoTunnel**
 
-### Misc (11 modules)
-FakePlayer, MiddleClickFriend, AutoDisconnect, AntiAFK, ChatSuffix, Spammer, AutoReconnect, NameProtect, SkinBlinker, PacketLogger, ClickTP
+### Misc (14 modules)
+FakePlayer, MiddleClickFriend, AutoDisconnect, AntiAFK, ChatSuffix, Spammer, AutoReconnect, NameProtect, SkinBlinker, PacketLogger, ClickTP, **AntiSpam**, **PingSpoof**, **PortalGodMode**
 
 ### HUD Elements
-Watermark, ArrayList (animated), Coordinates, FPS, TPS, Speed, Armor, Potion Timers, Inventory Viewer, Compass, Server Info, Notifications (toast system)
+Watermark, ArrayList (animated), Coordinates, FPS, TPS, Speed, Armor, Potion Timers, Inventory Viewer, Compass, Server Info, Notifications (toast system), **TotemPops** (pop list), **Keystrokes**, **Ping**, **Biome**
+
+### Commands
+`.toggle`, `.bind`, `.prefix`, `.friend`, `.help`, `.hclip`, `.vclip`, `.config`, `.waypoint`, **`.panic`**, **`.peek`**
 
 ---
 
@@ -145,6 +148,8 @@ Also install Fabric Loader and Fabric API as described above.
 | `.wp list` | List all waypoints |
 | `.config save` | Save current config |
 | `.config load` | Load saved config |
+| `.panic` | Instantly disable all modules |
+| `.peek` | Show contents of held container (shulker, bundle) |
 
 ---
 

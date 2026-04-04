@@ -5,11 +5,15 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import dev.eclipse.gui.hud.elements.ArmorElement;
 import dev.eclipse.gui.hud.elements.ArrayListElement;
+import dev.eclipse.gui.hud.elements.BiomeElement;
 import dev.eclipse.gui.hud.elements.CompassElement;
 import dev.eclipse.gui.hud.elements.CoordinatesElement;
 import dev.eclipse.gui.hud.elements.FPSElement;
 import dev.eclipse.gui.hud.elements.InventoryViewerElement;
+import dev.eclipse.gui.hud.elements.KeystrokesElement;
 import dev.eclipse.gui.hud.elements.NotificationElement;
+import dev.eclipse.gui.hud.elements.PingElement;
+import dev.eclipse.gui.hud.elements.PopCounterElement;
 import dev.eclipse.gui.hud.elements.PotionTimerElement;
 import dev.eclipse.gui.hud.elements.ServerInfoElement;
 import dev.eclipse.gui.hud.elements.SpeedElement;
@@ -47,6 +51,10 @@ public final class HUDManager {
         elements.add(new CompassElement());
         elements.add(new ServerInfoElement());
         elements.add(new NotificationElement());
+        elements.add(new PopCounterElement());
+        elements.add(new KeystrokesElement());
+        elements.add(new PingElement());
+        elements.add(new BiomeElement());
     }
 
     public void render(GuiGraphics graphics, float tickDelta) {

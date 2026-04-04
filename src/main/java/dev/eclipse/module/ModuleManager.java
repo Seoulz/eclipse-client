@@ -4,18 +4,22 @@ import dev.eclipse.module.combat.*;
 import dev.eclipse.module.movement.*;
 import dev.eclipse.module.render.Animations;
 import dev.eclipse.module.render.BlockHighlight;
+import dev.eclipse.module.render.BreadCrumbs;
 import dev.eclipse.module.render.BreakESP;
 import dev.eclipse.module.render.CameraClip;
 import dev.eclipse.module.render.Chams;
 import dev.eclipse.module.render.CustomFOV;
 import dev.eclipse.module.render.ESP;
 import dev.eclipse.module.render.FreeCam;
+import dev.eclipse.module.render.FreeLook;
 import dev.eclipse.module.render.Fullbright;
 import dev.eclipse.module.render.HandView;
+import dev.eclipse.module.render.Hitmarkers;
 import dev.eclipse.module.render.HoleESP;
 import dev.eclipse.module.render.LogoutSpots;
 import dev.eclipse.module.render.Nametags;
 import dev.eclipse.module.render.NoRender;
+import dev.eclipse.module.render.RangeCircle;
 import dev.eclipse.module.render.StorageESP;
 import dev.eclipse.module.render.TimeChanger;
 import dev.eclipse.module.render.Tracers;
@@ -67,6 +71,10 @@ public final class ModuleManager {
         modules.add(new Animations());
         modules.add(new TimeChanger());
         modules.add(new HandView());
+        modules.add(new Hitmarkers());
+        modules.add(new RangeCircle());
+        modules.add(new FreeLook());
+        modules.add(new BreadCrumbs());
         modules.add(new ClickGuiModule());
         modules.add(new HUDEditorModule());
 
@@ -86,6 +94,14 @@ public final class ModuleManager {
         modules.add(new Offhand());
         modules.add(new AutoTrap());
         modules.add(new BowAimbot());
+        modules.add(new TriggerBot());
+        modules.add(new BowSpam());
+        modules.add(new AutoCity());
+        modules.add(new PopCounter());
+        modules.add(new AutoWeb());
+        modules.add(new AntiSurround());
+        modules.add(new SelfWeb());
+        modules.add(new AutoGap());
 
         // Movement modules
         modules.add(new Sprint());
@@ -104,6 +120,10 @@ public final class ModuleManager {
         modules.add(new Scaffold());
         modules.add(new BoatFly());
         modules.add(new EntitySpeed());
+        modules.add(new AntiLevitation());
+        modules.add(new Parkour());
+        modules.add(new TickShift());
+        modules.add(new ElytraTweaks());
 
         // Player modules
         modules.add(new AutoEat());
@@ -121,6 +141,13 @@ public final class ModuleManager {
         modules.add(new FakeLag());
         modules.add(new PacketMine());
         modules.add(new Rotation());
+        modules.add(new HotbarReplenish());
+        modules.add(new MultiTask());
+        modules.add(new InventoryMove());
+        modules.add(new AutoEXP());
+        modules.add(new XCarry());
+        modules.add(new InventoryCleaner());
+        modules.add(new GhostHand());
 
         // World modules
         modules.add(new Nuker());
@@ -131,6 +158,10 @@ public final class ModuleManager {
         modules.add(new NewChunks());
         modules.add(new Ambience());
         modules.add(new AutoMine());
+        modules.add(new AirPlace());
+        modules.add(new ForcePlace());
+        modules.add(new LiquidInteract());
+        modules.add(new AutoTunnel());
 
         // Misc modules
         modules.add(new FakePlayer());
@@ -144,6 +175,9 @@ public final class ModuleManager {
         modules.add(new SkinBlinker());
         modules.add(new PacketLogger());
         modules.add(new ClickTP());
+        modules.add(new AntiSpam());
+        modules.add(new PingSpoof());
+        modules.add(new PortalGodMode());
     }
 
     public List<Module> getModules() {

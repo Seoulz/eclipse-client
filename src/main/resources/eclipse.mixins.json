@@ -12,6 +12,9 @@
     "MixinLivingEntity",
     "MixinEntity",
     "MixinClientConnection",
+    "MixinKeyboardInput",
+    "MixinCamera",
+    "MixinMultiPlayerGameMode",
     "accessor.IMinecraftAccessor",
     "accessor.IMultiPlayerGameModeAccessor",
     "accessor.ITimerAccessor"
